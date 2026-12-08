@@ -393,7 +393,7 @@
 				"label": "Select a brunch reservation time:",
 				"type": "select",
 				"count_from": "guest2",
-				"limit": 900,
+				"limit": 1060,
 				"range": [
 					{
 						"value": "10:00am",
@@ -405,31 +405,31 @@
 					},
 					{
 						"value": "11:00am",
-						"limit": 100
+						"limit": 120
 					},
 					{
 						"value": "11:30am",
-						"limit": 100
+						"limit": 120
 					},
 					{
 						"value": "Noon",
-						"limit": 100
+						"limit": 120
 					},
 					{
 						"value": "12:30pm",
-						"limit": 100
+						"limit": 120
 					},
 					{
 						"value": "1:00pm",
-						"limit": 100
+						"limit": 120
 					},
 					{
 						"value": "1:30pm",
-						"limit": 100
+						"limit": 120
 					},
 					{
 						"value": "2:00pm",
-						"limit": 100
+						"limit": 120
 					}
 				],	
 				"required": true,
