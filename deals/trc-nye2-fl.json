@@ -134,7 +134,7 @@
 				"label": "Select a dinner reservation time:",
 				"type": "select",
 				"count_from": "guest",
-				"limit": 900,
+				"limit": 950,
 				"range": [
 					{
 						"value": "4:00pm",
@@ -146,23 +146,23 @@
 					},
 					{
 						"value": "5:00pm",
-						"limit": 100
+						"limit": 110
 					},
 					{
 						"value": "5:30pm",
-						"limit": 100
+						"limit": 110
 					},
 					{
 						"value": "6:00pm",
-						"limit": 100
+						"limit": 110
 					},
 					{
 						"value": "6:30pm",
-						"limit": 100
+						"limit": 110
 					},
 					{
 						"value": "7:00pm",
-						"limit": 100
+						"limit": 110
 					},
 					{
 						"value": "7:30pm",
