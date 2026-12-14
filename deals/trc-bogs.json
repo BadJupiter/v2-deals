@@ -7,18 +7,18 @@
 		"content": "Can't play if you ain't authenticated!"
 	},
 	"active": {
-		"start": "2027-01-01 5:00AM PST",
-		"end": "2027-01-23 11:59PM PST"
+		"start": "2026-12-22 5:00AM PST",
+		"end": "2027-01-09 11:59PM PST"
 	},
 
 	"META": {
-		"name": "Patagonia Boutique",
-		"description": "Pick up a FREE Patagonia Jacket at the Patagonia Boutique!",
-		"dt": "January 22nd-23rd",
-		"event_start_dt": "2027-01-22 12:00PM PST"
+		"name": "BOGS Boutique",
+		"description": "Pick up a FREE Pair of BOGS Rain Boots at the BOGS Boutique!",
+		"dt": "January 8th-9th",
+		"event_start_dt": "2027-01-08 12:00PM PST"
 	},
 	
-	"summary_info": "Patagonia Boutique",
+	"summary_info": "BOGS Boutique",
 	"FORM": {
 		"fields": [
 			{
@@ -31,11 +31,11 @@
 			},
 			{
 				"type": "info",
-				"markdown": "# Patagonia Boutique"
+				"markdown": "# BOGS Boutique"
 			},
 			{
 				"type": "info",
-				"markdown": "## **January 22nd-23rd, 2027**"
+				"markdown": "## **January 8th-9th, 2027**"
 			},
 			{
 				"type": "info",
@@ -47,7 +47,7 @@
 			},
 			{
 				"type": "info",
-				"markdown": "It's our pleasure to invite our valued Three Rivers guests to our **Patagonia Boutique**!",
+				"markdown": "It's our pleasure to invite our valued Three Rivers guests to our **BOGS Boutique**!",
 				"justify": "center"
 			},
 			{
@@ -56,7 +56,7 @@
 			},
 			{
 				"id": "attend",
-				"label": "Will you attend the Patagonia Boutique?",
+				"label": "Will you attend the BOGS Boutique?",
 				"type": "select",
 				"range": [
 					"Yes",
@@ -88,8 +88,8 @@
 				"label": "Which day would you like to attend?",
 				"type": "select",
 				"range": [
-					"Friday, January 22nd",
-					"Saturday, January 23rd"
+					"Friday, January 8th",
+					"Saturday, January 9th"
 				],
 				"required": true,
 				"conditional": {
@@ -157,7 +157,7 @@
 					},
 					{
 						"field": "day",
-						"value": "Friday, January 22nd"
+						"value": "Friday, January 8th"
 					},
 					{
 						"field": "location",
@@ -225,7 +225,7 @@
 					},
 					{
 						"field": "day",
-						"value": "Saturday, January 23rd"
+						"value": "Saturday, January 9th"
 					},
 					{
 						"field": "location",
@@ -293,7 +293,7 @@
 					},
 					{
 						"field": "day",
-						"value": "Friday, January 22nd"
+						"value": "Friday, January 8th"
 					},
 					{
 						"field": "location",
@@ -361,7 +361,7 @@
 					},
 					{
 						"field": "day",
-						"value": "Saturday, January 23rd"
+						"value": "Saturday, January 9th"
 					},
 					{
 						"field": "location",
