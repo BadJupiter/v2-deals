@@ -401,7 +401,7 @@
 			},
 			{
 				"type": "fields_group",
-				"bgcolor": "#DCEAE5",
+				"bgcolor": "#D5E2F0",
 				"fields": [
 					{
 						"id": "z_FIRSTNAME",
