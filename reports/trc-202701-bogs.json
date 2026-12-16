@@ -1,7 +1,7 @@
 {
 	"biz_id": "threerivers",
 	"deal_tokens": [
-		"trc-fragrance2"
+		"trc-bogs"
 	],
 	"most_recent_only": true,
 	"most_recent_key": "Player ID",
@@ -48,20 +48,28 @@
 			"attrib": "attend"
 		},
 		{
+			"column_name": "Location",
+			"attrib": "location"
+		},
+		{
 			"column_name": "Day",
 			"attrib": "day"
 		},
 		{
-			"column_name": "Day1Time",
-			"attrib": "day1time"
+			"column_name": "FLday1time",
+			"attrib": "FLday1time"
 		},
 		{
-			"column_name": "Day2Time",
-			"attrib": "day2time"
+			"column_name": "FLday2time",
+			"attrib": "FLday2time"
 		},
-				{
-			"column_name": "Day3Time",
-			"attrib": "day3time"
+		{
+			"column_name": "CBday1time",
+			"attrib": "CBday1time"
+		},
+		{
+			"column_name": "CBday2time",
+			"attrib": "CBday2time"
 		},
 		{
 			"column_name": "Room",
